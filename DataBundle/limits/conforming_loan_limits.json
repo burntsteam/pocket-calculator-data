@@ -1,7 +1,7 @@
 {
   "coverage_start": "2024",
-  "coverage_end": "2026",
-  "last_bundled_update": "2026-11-18",
+  "coverage_end": "2027",
+  "last_bundled_update": "2026-11-30",
   "source": "Federal Housing Finance Agency, conforming loan limit values (county list)",
   "note": "one_unit_baseline is the national baseline limit for one-unit properties; one_unit_ceiling is the contiguous-US high-cost ceiling. HUD keys the FHA annual MIP tier to the baseline.",
   "limits": [
@@ -21,6 +21,12 @@
       "year": 2026,
       "one_unit_baseline": "832750",
       "one_unit_ceiling": "1249125",
+      "county_rows": 3235
+    },
+    {
+      "year": 2027,
+      "one_unit_baseline": "855400",
+      "one_unit_ceiling": "1283100",
       "county_rows": 3235
     }
   ]
