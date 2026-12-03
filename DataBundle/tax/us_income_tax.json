@@ -5,7 +5,7 @@
     2025,
     2026
   ],
-  "last_bundled_update": "2026-09-30",
+  "last_bundled_update": "2026-12-02",
   "years": {
     "2025": {
       "tax_year": 2025,
@@ -424,7 +424,7 @@
               ]
             }
           },
-          "note": "Flat 4.95%; no standard deduction; $2,850 exemption per filer (lost above $250,000 of AGI, $500,000 joint — not modeled)."
+          "note": "Flat 4.95%; no standard deduction; $2,850 exemption per filer (lost above $250,000 of AGI, $500,000 joint)."
         },
         "IN": {
           "name": "Indiana",
@@ -4272,7 +4272,7 @@
     },
     "2026": {
       "tax_year": 2026,
-      "source_note": "Federal & FICA: IRS Rev. Proc. 2025-32 / SSA 2026. State schedules: each state's 2026 rates, deductions and exemptions by filing status, or its 2025 figures where 2026 ones are not yet published (credits and local taxes not included). Estimate only — not tax advice; verify against official sources.",
+      "source_note": "Federal & FICA: IRS Rev. Proc. 2025-32 / SSA 2026. State schedules: each state's 2026 rates, deductions and exemptions by filing status, or its 2025 figures where 2026 ones are not yet published (most credits and local taxes not included). Estimate only — not tax advice; verify against official sources.",
       "federal": {
         "filing_statuses": {
           "single": {
@@ -4687,7 +4687,7 @@
               ]
             }
           },
-          "note": "Flat 4.95%; no standard deduction; $2,925 exemption per filer (lost above $250,000 of AGI, $500,000 joint — not modeled)."
+          "note": "Flat 4.95%; no standard deduction; $2,925 exemption per filer (lost above $250,000 of AGI, $500,000 joint)."
         },
         "IN": {
           "name": "Indiana",
@@ -5062,42 +5062,43 @@
           "type": "progressive",
           "filing_statuses": {
             "single": {
-              "standard_deduction": "5706",
+              "standard_deduction": "5900",
+              "personal_exemption_credit": "158",
               "brackets": [
                 {
                   "threshold": "0",
                   "rate": "0.01"
                 },
                 {
-                  "threshold": "11079",
+                  "threshold": "11456",
                   "rate": "0.02"
                 },
                 {
-                  "threshold": "26264",
+                  "threshold": "27157",
                   "rate": "0.04"
                 },
                 {
-                  "threshold": "41452",
+                  "threshold": "42861",
                   "rate": "0.06"
                 },
                 {
-                  "threshold": "57542",
+                  "threshold": "59498",
                   "rate": "0.08"
                 },
                 {
-                  "threshold": "72724",
+                  "threshold": "75197",
                   "rate": "0.093"
                 },
                 {
-                  "threshold": "371479",
+                  "threshold": "384109",
                   "rate": "0.103"
                 },
                 {
-                  "threshold": "445771",
+                  "threshold": "460927",
                   "rate": "0.113"
                 },
                 {
-                  "threshold": "742953",
+                  "threshold": "768213",
                   "rate": "0.123"
                 },
                 {
@@ -5107,38 +5108,39 @@
               ]
             },
             "marriedJoint": {
-              "standard_deduction": "11412",
+              "standard_deduction": "11800",
+              "personal_exemption_credit": "316",
               "brackets": [
                 {
                   "threshold": "0",
                   "rate": "0.01"
                 },
                 {
-                  "threshold": "22158",
+                  "threshold": "22912",
                   "rate": "0.02"
                 },
                 {
-                  "threshold": "52528",
+                  "threshold": "54314",
                   "rate": "0.04"
                 },
                 {
-                  "threshold": "82904",
+                  "threshold": "85722",
                   "rate": "0.06"
                 },
                 {
-                  "threshold": "115084",
+                  "threshold": "118996",
                   "rate": "0.08"
                 },
                 {
-                  "threshold": "145448",
+                  "threshold": "150394",
                   "rate": "0.093"
                 },
                 {
-                  "threshold": "742958",
+                  "threshold": "768218",
                   "rate": "0.103"
                 },
                 {
-                  "threshold": "891542",
+                  "threshold": "921854",
                   "rate": "0.113"
                 },
                 {
@@ -5146,44 +5148,45 @@
                   "rate": "0.123"
                 },
                 {
-                  "threshold": "1485906",
+                  "threshold": "1536426",
                   "rate": "0.133"
                 }
               ]
             },
             "headOfHousehold": {
-              "standard_deduction": "11412",
+              "standard_deduction": "11800",
+              "personal_exemption_credit": "158",
               "brackets": [
                 {
                   "threshold": "0",
                   "rate": "0.01"
                 },
                 {
-                  "threshold": "22173",
+                  "threshold": "22927",
                   "rate": "0.02"
                 },
                 {
-                  "threshold": "52530",
+                  "threshold": "54316",
                   "rate": "0.04"
                 },
                 {
-                  "threshold": "67716",
+                  "threshold": "70018",
                   "rate": "0.06"
                 },
                 {
-                  "threshold": "83805",
+                  "threshold": "86654",
                   "rate": "0.08"
                 },
                 {
-                  "threshold": "98990",
+                  "threshold": "102356",
                   "rate": "0.093"
                 },
                 {
-                  "threshold": "505208",
+                  "threshold": "522385",
                   "rate": "0.103"
                 },
                 {
-                  "threshold": "606251",
+                  "threshold": "626864",
                   "rate": "0.113"
                 },
                 {
@@ -5191,48 +5194,49 @@
                   "rate": "0.123"
                 },
                 {
-                  "threshold": "1010417",
+                  "threshold": "1044771",
                   "rate": "0.133"
                 }
               ]
             },
             "marriedSeparate": {
-              "standard_deduction": "5706",
+              "standard_deduction": "5900",
+              "personal_exemption_credit": "158",
               "brackets": [
                 {
                   "threshold": "0",
                   "rate": "0.01"
                 },
                 {
-                  "threshold": "11079",
+                  "threshold": "11456",
                   "rate": "0.02"
                 },
                 {
-                  "threshold": "26264",
+                  "threshold": "27157",
                   "rate": "0.04"
                 },
                 {
-                  "threshold": "41452",
+                  "threshold": "42861",
                   "rate": "0.06"
                 },
                 {
-                  "threshold": "57542",
+                  "threshold": "59498",
                   "rate": "0.08"
                 },
                 {
-                  "threshold": "72724",
+                  "threshold": "75197",
                   "rate": "0.093"
                 },
                 {
-                  "threshold": "371479",
+                  "threshold": "384109",
                   "rate": "0.103"
                 },
                 {
-                  "threshold": "445771",
+                  "threshold": "460927",
                   "rate": "0.113"
                 },
                 {
-                  "threshold": "742953",
+                  "threshold": "768213",
                   "rate": "0.123"
                 },
                 {
@@ -5242,7 +5246,7 @@
               ]
             }
           },
-          "note": "1%–12.3%, plus 1% on taxable income over $1,000,000 for every status. Exemption credits not modeled. 2026 figures not yet published (FTB indexes them each autumn); 2025 figures used."
+          "note": "Includes the 1% tax on taxable income over $1,000,000 and the full personal exemption credit. The high-income credit limitation and additional credits for dependents, age or blindness are not modeled."
         },
         "NY": {
           "name": "New York",
