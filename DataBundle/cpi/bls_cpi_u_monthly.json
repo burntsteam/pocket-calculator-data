@@ -2,8 +2,8 @@
   "series_id": "CUUR0000SA0",
   "series_name": "CPI-U, US City Average, All Items (NSA)",
   "coverage_start": "2007-01",
-  "coverage_end": "2026-10",
-  "last_bundled_update": "2026-12-08",
+  "coverage_end": "2026-11",
+  "last_bundled_update": "2026-12-11",
   "source": "U.S. Bureau of Labor Statistics",
   "observations": [
     {
@@ -953,6 +953,10 @@
     {
       "month": "2026-10",
       "value": "337.511"
+    },
+    {
+      "month": "2026-11",
+      "value": "336.040"
     }
   ]
 }
