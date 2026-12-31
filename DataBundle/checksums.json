@@ -2,15 +2,15 @@
   "files": {
     "cpi/bls_cpi_u_monthly.json": {
       "bytes": 15495,
-      "sha256": "3fa4b903f2aa4ce34593246718c98b9658e281ba18a07805d8c5f90d63fd0450"
+      "sha256": "facf66bfd7a8bd06f4dfdce326cd042c0c11acbdbf9481b48129e250565989c9"
     },
     "fx/frankfurter_rates.json": {
-      "bytes": 77676,
-      "sha256": "076078351ac6adfe57ea936e9a235c28dcdb3ce5ad82e67e22d2a5990958c7ca"
+      "bytes": 77677,
+      "sha256": "4dcc1e51c8bdaac0015ee51437e87f53ee28ff87f30bd950814dd04a1faa4db0"
     },
     "limits/conforming_loan_limits.json": {
       "bytes": 930,
-      "sha256": "467536d19ac752ef82de0abf87e4e276f891c97e4c547de54d4da9d1f11f7cde"
+      "sha256": "ecd983b5cf4583c6f67f2e63cfea64b1c962e1243baedec079e9e3b73d4ac7e4"
     },
     "tax/us_income_tax.json": {
       "bytes": 242846,
@@ -22,13 +22,13 @@
     },
     "treasury/treasury_auctions.json": {
       "bytes": 20019,
-      "sha256": "081f2f622fb3981d0c3a0e2eead24119056fd5f196c759518b2e9da6051f937c"
+      "sha256": "ea8e2f0e2712b079420260f6ae3cf3e5cebd8cf85e4dcd2f8e1b19e70b510e29"
     },
     "treasury/treasury_rates.json": {
       "bytes": 61397,
-      "sha256": "ef0f280360bf74952681e5f25ae6de037782e39fb8b208262ddbe00028bfb107"
+      "sha256": "bbc1a376e3f123a8ba45b1300f18cea42daeb1a4d16c62b05430fa2756137b6d"
     }
   },
   "format": 1,
-  "generated_at": "2026-12-30T07:22:47Z"
+  "generated_at": "2026-12-31T07:22:07Z"
 }
